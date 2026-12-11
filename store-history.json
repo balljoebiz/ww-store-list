@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T21:11:40.770Z",
+  "updatedAt": "2026-12-11T22:15:41.558Z",
   "stores": {
     "505": {
       "storeNo": "505",
@@ -16,7 +16,7 @@
       },
       "url": "/zh/store/wwhk_505_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "507": {
@@ -34,7 +34,7 @@
       },
       "url": "/zh/store/wwhk_507_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "510": {
@@ -52,7 +52,7 @@
       },
       "url": "/zh/store/wwhk_510_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "511": {
@@ -70,7 +70,7 @@
       },
       "url": "/zh/store/wwhk_511_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "516": {
@@ -88,7 +88,7 @@
       },
       "url": "/zh/store/wwhk_516_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "519": {
@@ -106,7 +106,7 @@
       },
       "url": "/zh/store/wwhk_519_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "520": {
@@ -124,7 +124,7 @@
       },
       "url": "/zh/store/wwhk_520_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "533": {
@@ -142,7 +142,7 @@
       },
       "url": "/zh/store/wwhk_533_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "536": {
@@ -160,7 +160,7 @@
       },
       "url": "/zh/store/wwhk_536_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "538": {
@@ -178,7 +178,7 @@
       },
       "url": "/zh/store/wwhk_538_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "539": {
@@ -196,7 +196,7 @@
       },
       "url": "/zh/store/wwhk_539_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "572": {
@@ -215,7 +215,7 @@
       "url": "/zh/store/wwhk_572_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
       "lastSeen": "2026-12-10T21:11:40.770Z",
-      "removedAt": null
+      "removedAt": "2026-12-11T22:15:41.558Z"
     },
     "576": {
       "storeNo": "576",
@@ -232,7 +232,7 @@
       },
       "url": "/zh/store/wwhk_576_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "577": {
@@ -250,7 +250,7 @@
       },
       "url": "/zh/store/wwhk_577_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "579": {
@@ -268,7 +268,7 @@
       },
       "url": "/zh/store/wwhk_579_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "584": {
@@ -286,7 +286,7 @@
       },
       "url": "/zh/store/wwhk_584_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "588": {
@@ -304,7 +304,25 @@
       },
       "url": "/zh/store/wwhk_588_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-10-29 16:18:52 +0800",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
+      "removedAt": null
+    },
+    "592": {
+      "storeNo": "592",
+      "name": "馬鞍山廣場",
+      "nameEn": "Ma On Shan Plaza",
+      "region": "新界",
+      "district": "馬鞍山",
+      "town": "新界",
+      "address": "馬鞍山廣場3樓345-346 & 354-363 號部份舖位",
+      "hours": "Daily: 11am-8pm；zt 星期一至日；11am-8pm zh；星期一至日 11am-8pm；592",
+      "geo": {
+        "lat": 22.425704,
+        "lng": 114.232558
+      },
+      "url": "/zh/store/wwhk_592_ZT?lat=22.312609&long=114.225324",
+      "firstSeen": "2026-12-11T22:15:41.558Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     },
     "593": {
@@ -322,7 +340,7 @@
       },
       "url": "/zh/store/wwhk_593_ZT?lat=22.312609&long=114.225324",
       "firstSeen": "2026-11-13T13:19:55.173Z",
-      "lastSeen": "2026-12-10T21:11:40.770Z",
+      "lastSeen": "2026-12-11T22:15:41.558Z",
       "removedAt": null
     }
   }
